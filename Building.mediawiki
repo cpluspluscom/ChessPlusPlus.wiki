@@ -4,7 +4,7 @@ Note that the executable must be placed in the same folder as config.xml - the p
 
 THe project uses [http://www.cmake.org/ CMake] to generate makefiles or project files of your choice. Most compilers can use the default settings - it will assume you have SFML, Boost, and json-parser installed to the lib folder as expected. You can override each path as shown in the configuration options below.
 
-__NO_TOC__
+__NOTOC__
 
 == Configuration Options ==
 Pass these to the commandline:
