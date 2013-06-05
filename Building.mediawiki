@@ -15,13 +15,13 @@ Pass these to the commandline:
 * <tt>-DSFMLLIB=path</tt> set an alternate path for SFML
 
 == [http://www.mingw.org/ MinGW] ==
-* <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_FLAGS="-std=c++11" .`
-* <tt>mingw32-make</tt> or <tt>make`
+* <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_FLAGS="-std=c++11" .</tt>
+* <tt>mingw32-make</tt> or <tt>make</tt>
 
 == [http://clang.llvm.org/ CLang++] ==
 On Windows, we recommend that you use clang++ in combination with MinGW (the "[http://llvm.org/releases/download.html#3.2 experimental]" version for MinGW works on Windows). The generator you have to use is "MinGW Makefiles", but works with clang.
-* <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 .`
-* <tt>make</tt> or <tt>mingw32-make`
+* <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 .</tt>
+* <tt>make</tt> or <tt>mingw32-make</tt>
 
 == Visual Studio ==
 The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Visual Studio fully supports all of the features we use. We considered supporting it at first, but it would just be too limiting. When Microsoft catches up, cmake already has support for building MSVC project files for you (and it will be the default if you have Visual Studio installed on Windows).
