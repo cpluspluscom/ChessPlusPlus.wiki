@@ -1,8 +1,8 @@
-Building the project is relatively simple. Firstly, you need to make sure you have [http://www.boost.org/ boost] and [http://www.sfml-dev.org/ SFML 2.x] installed and built properly - they are included with the project as submodules that reference working versions, if you want to can init and update the submodules to get the code (or <tt>git clone --recursive</tt>).
+Building the project is relatively simple. Firstly, you need to make sure you have [http://www.boost.org/ boost 1.x] and [http://www.sfml-dev.org/ SFML 2.x] installed and built properly - they are included with the project as submodules that reference working versions, if you want to can init and update the submodules to get the code (or <tt>git clone --recursive</tt>).
 
 Note that the executable must be placed in the same folder as config.json - the program gets resource paths based off of that location. If the executable is run from any other location, the program will error out. (You can also adjust the program's working directory and run it from anywhere)
 
-The project uses [http://www.cmake.org/ CMake] to generate makefiles or project files of your choice. Make sure you `git checkout cmake` after cloning to us CMake. Most compilers can use the default settings - it will assume you have SFML and json-parser installed to the lib folder as expected, and that you have boost installed properly in your environment. You can override each path as shown in the configuration options below.
+The project uses [http://www.cmake.org/ CMake 2.8+] to generate makefiles or project files of your choice. Make sure you `git checkout cmake` after cloning to us CMake. Most compilers can use the default settings - it will assume you have SFML and json-parser installed to the lib folder as expected, and that you have boost installed properly in your environment. You can override each path as shown in the configuration options below.
 
 Scroll to the bottom of the page for a handy batch script for Windows users. If you're not a Windows user you probably know how to adapt it to your system or write your own.
 
@@ -19,15 +19,16 @@ Pass these to the commandline:
 == [http://www.mingw.org/ MinGW] ==
 * <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_FLAGS="-std=c++11" .</tt>
 * <tt>mingw32-make</tt> or <tt>make</tt>
-We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost built especially for you.
+We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost built especially for you. Use at least version 2.8.x
 
 == [http://clang.llvm.org/ CLang++] ==
 On Windows, we recommend that you use clang++ in combination with MinGW. The latest versions of clang no longer include binaries that work with MinGW on Windows, instead you have to build clang yourself. This can be a daunting task, but if you ask LB he might help. The generator you have to use is "MinGW Makefiles", but we will be instructing it to use clang as the compiler (the linker, etc. will still default to MinGW).
 * <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 .</tt>
 * <tt>make</tt> or <tt>mingw32-make</tt>
+Use at least clang 3.x
 
 == Visual Studio ==
-The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Visual Studio fully supports all of the features we use. We considered supporting it at first, but it would just be too limiting. When Microsoft catches up, cmake already has support for building MSVC project files for you (and it will be the default if you have Visual Studio installed on Windows).
+The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Visual Studio fully supports all of the features we use. We considered supporting it at first, but it would just be too limiting. When Microsoft catches up, cmake already has support for building MSVC project files for you (and it will be the default if you have Visual Studio installed on Windows). If MSVC can build the project without issue, let us know and edit this section.
 
 == Other ==
 [https://www.google.com/ Click here] for information on compiling with other compilers and platforms.
