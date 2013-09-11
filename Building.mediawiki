@@ -1,4 +1,4 @@
-Building the project is relatively simple. Firstly, you need to make sure you have [http://www.boost.org/ boost] and [http://www.sfml-dev.org/ SFML 2.0] installed and built properly - they are included with the project as submodules that reference working versions, if you want to can init and update the submodules to get the code (or <tt>git clone --recursive</tt>).
+Building the project is relatively simple. Firstly, you need to make sure you have [http://www.boost.org/ boost] and [http://www.sfml-dev.org/ SFML 2.1] installed and built properly - they are included with the project as submodules that reference working versions, if you want to can init and update the submodules to get the code (or <tt>git clone --recursive</tt>).
 
 Note that the executable must be placed in the same folder as config.json - the program gets resource paths based off of that location. If the executable is run from any other location, the program will error out. (You can also adjust the program's working directory and run it from anywhere)
 
