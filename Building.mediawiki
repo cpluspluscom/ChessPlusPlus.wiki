@@ -36,7 +36,7 @@ The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Vi
 == Windows Batch Script ==
 This convenient batch script it useful for quickly building and/or developing the project. Place it in the root ChessPlusPlus folder with whatever name you like (e.g. `build.dat`) and run it - it will clear/create a folder called `build`, run CMake, and then run `make` for you. After this the console will stay open allowing you to `cls && make` over and over as you develop the project. If files are added or removed, you need to close the window and run the script again to re-run CMake.
 ```bat
-del /s /f /q .\build\* && for /f %%f in ('dir /ad /b .\build\') do rd /s /q .\build\%f
+del /s /f /q .\build\* && for /f %%f in ('dir /ad /b .\build\ ') do rd /s /q .\build\%f
 title ChessPlusPlus-Build && mkdir build
 cd build && cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 ../
 cmd /k "mingw32-make"
