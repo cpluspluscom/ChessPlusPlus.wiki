@@ -7,3 +7,5 @@ irc.freenode.net #ChessPlusPlus
 <br/>(You can join via [http://webchat.freenode.net/ webchat] if you don't have a client)
 
 There is also the [http://cpluspluscom.GitHub.IO/ChessPlusPlus/ website] hosted by GitHub Pages, which is focused on maintaining game content. This wiki is focused on maintaining information on coding for the project.
+
+If you want to know what the latest developments are, check the [https://github.com/cpluspluscom/ChessPlusPlus/issues issues], the [https://github.com/cpluspluscom/ChessPlusPlus/network network graph], or whatever [https://github.com/LB--/ChessPlusPlus/compare/cpluspluscom:master...lb-refactor#files_bucket LB] or [https://github.com/Thumperrr/ChessPlusPlus/compare/cpluspluscom:master...master#files_bucket Thumper] are doing.
