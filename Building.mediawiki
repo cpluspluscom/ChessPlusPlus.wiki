@@ -1,8 +1,10 @@
 Building the project is relatively simple. Firstly, you need to make sure you have [http://www.boost.org/ boost] and [http://www.sfml-dev.org/ SFML 2.0] installed and built properly - they are included with the project as submodules that reference working versions, if you want to can init and update the submodules to get the code (or <tt>git clone --recursive</tt>).
 
-Note that the executable must be placed in the same folder as config.xml - the program gets resource paths based off of that location. If the executable is run from any other location, the program will error out. (You can also adjust the program's working directory and run it from anywhere)
+Note that the executable must be placed in the same folder as config.json - the program gets resource paths based off of that location. If the executable is run from any other location, the program will error out. (You can also adjust the program's working directory and run it from anywhere)
 
-THe project uses [http://www.cmake.org/ CMake] to generate makefiles or project files of your choice. Most compilers can use the default settings - it will assume you have SFML, Boost, and json-parser installed to the lib folder as expected. You can override each path as shown in the configuration options below.
+The project uses [http://www.cmake.org/ CMake] to generate makefiles or project files of your choice. Make sure you `git checkout cmake` after cloning to us CMake. Most compilers can use the default settings - it will assume you have SFML and json-parser installed to the lib folder as expected, and that you have boost installed properly in your environment. You can override each path as shown in the configuration options below.
+
+Scroll to the bottom of the page for a handy batch script for Windows users. If you're not a Windows user you probably know how to adapt it to your system or write your own.
 
 __NOTOC__
 
@@ -17,9 +19,10 @@ Pass these to the commandline:
 == [http://www.mingw.org/ MinGW] ==
 * <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_FLAGS="-std=c++11" .</tt>
 * <tt>mingw32-make</tt> or <tt>make</tt>
+We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost built especially for you.
 
 == [http://clang.llvm.org/ CLang++] ==
-On Windows, we recommend that you use clang++ in combination with MinGW (the "[http://llvm.org/releases/download.html#3.2 experimental]" version for MinGW works on Windows). The generator you have to use is "MinGW Makefiles", but works with clang.
+On Windows, we recommend that you use clang++ in combination with MinGW. The latest versions of clang no longer include binaries that work with MinGW on Windows, instead you have to build clang yourself. This can be a daunting task, but if you ask LB he might help. The generator you have to use is "MinGW Makefiles", but we will be instructing it to use clang as the compiler (the linker, etc. will still default to MinGW).
 * <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 .</tt>
 * <tt>make</tt> or <tt>mingw32-make</tt>
 
@@ -28,3 +31,13 @@ The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Vi
 
 == Other ==
 [https://www.google.com/ Click here] for information on compiling with other compilers and platforms.
+
+== Windows Batch Script ==
+This convenient batch script it useful for quickly building and/or developing the project. Place it in the root ChessPlusPlus folder with whatever name you like (e.g. `build.dat`) and run it - it will clear/create a folder called `build`, run CMake, and then run `make` for you. After this the console will stay open allowing you to `cls && make` over and over as you develop the project. If files are added or removed, you need to close the window and run the script again to re-run CMake.
+```batch
+del /s /f /q .\build\* && for /f %%f in ('dir /ad /b .\build\') do rd /s /q .\build\%f
+title ChessPlusPlus-Build && mkdir build
+cd build && cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 ../
+cmd /k "mingw32-make"
+```
+Obviously you will need to edit some commands to fine-tune it to your environment and preferences. For example, if you don't want to build with clang, change or remove the definitions that tell CMake what compiler to use. If your make command is just `make` and not `mingw32-make`, change it!
