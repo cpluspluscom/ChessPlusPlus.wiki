@@ -2,7 +2,7 @@ Building the project is relatively simple. Firstly, you need to make sure you ha
 
 Note that the executable must be placed in the same folder as config.json - the program gets resource paths based off of that location. If the executable is run from any other location, the program will error out. (You can also adjust the program's working directory and run it from anywhere)
 
-The project uses [http://www.cmake.org/ CMake 2.8+] to generate makefiles or project files of your choice. Make sure you `git checkout cmake` after cloning to us CMake. Most compilers can use the default settings - it will assume you have SFML and json-parser installed to the lib folder as expected, and that you have boost installed properly in your environment. You can override each path as shown in the configuration options below.
+The project uses [http://www.cmake.org/ CMake 2.8+] to generate makefiles or project files of your choice. Make sure you <tt>git checkout cmake</tt> after cloning to us CMake. Most compilers can use the default settings - it will assume you have SFML and json-parser installed to the lib folder as expected, and that you have boost installed properly in your environment. You can override each path as shown in the configuration options below.
 
 Scroll to the bottom of the page for a handy batch script for Windows users. If you're not a Windows user you probably know how to adapt it to your system or write your own.
 
@@ -34,11 +34,11 @@ The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Vi
 [https://www.google.com/ Click here] for information on compiling with other compilers and platforms.
 
 == Windows Batch Script ==
-This convenient batch script it useful for quickly building and/or developing the project. Place it in the root ChessPlusPlus folder with whatever name you like (e.g. `build.dat`) and run it - it will clear/create a folder called `build`, run CMake, and then run `make` for you. After this the console will stay open allowing you to `cls && make` over and over as you develop the project. If files are added or removed, you need to close the window and run the script again to re-run CMake.
+This convenient batch script it useful for quickly building and/or developing the project. Place it in the root ChessPlusPlus folder with whatever name you like (e.g. <tt>build.dat</tt>) and run it - it will clear/create a folder called <tt>build</tt>, run CMake, and then run <tt>make</tt> for you. After this the console will stay open allowing you to <tt>cls && make</tt> over and over as you develop the project. If files are added or removed, you need to close the window and run the script again to re-run CMake.
 ```bat
 del /s /f /q .\build\* && for /f %%f in ('dir /ad /b .\build\ ') do rd /s /q .\build\%f
 title ChessPlusPlus-Build && mkdir build
 cd build && cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 ../
 cmd /k "mingw32-make"
 ```
-Obviously you will need to edit some commands to fine-tune it to your environment and preferences. For example, if you don't want to build with clang, change or remove the definitions that tell CMake what compiler to use. If your make command is just `make` and not `mingw32-make`, change it!
+Obviously you will need to edit some commands to fine-tune it to your environment and preferences. For example, if you don't want to build with clang, change or remove the definitions that tell CMake what compiler to use. If your make command is just <tt>make</tt> and not <tt>mingw32-make</tt>, change it!
