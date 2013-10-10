@@ -33,7 +33,7 @@ g++ --version
 ```
 ![](http://i.imgur.com/a1PS7hq.png)
 
-If your output is similar to the above, you've done everything correctly and can [move on to the next step](#downloading--building-boost-32-bit-only).
+If your output is similar to the above, you've done everything correctly and can [move on to the next step](MinGW-Build-Tutorial#downloading--building-boost-32-bit-only).
 
 ## Installing MinGW for 64-bit Computers
 This is significantly easier, since there is a distribution known as "nuwen MinGW" which has boost already included, among other things.
