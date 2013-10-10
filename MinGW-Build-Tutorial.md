@@ -124,7 +124,29 @@ mingw32-make install
 ```
 If you encounter an error with sfml-main, navigate to `SFML-*\src\SFML\Main\` and open `SFML_Main.cpp`, the at the end of line 33 which reads `#if defined(_WIN32)`, add `&& 0` to the end so it reads `#if defined(_WIN32) && 0`. This is a workaround for certain environments where `_WIN32` is defined but `__argc` and `__argv` are not. Then, re-run `mingw32-make install`.
 
-After this, it should copy files to your Program Files folder in an SFML subfolder. Keep track of whether this is `Program Files` or `Program Files (x86)` - you will use it in the next step, which you may now go on to.
+After it has successfully built SFML, it should copy files to your Program Files folder in an SFML subfolder. Keep track of whether this is `Program Files` or `Program Files (x86)` - you will use it in the next step. You can now close the console window and move on to the next step.
 
 ## Building & Running ChessPlusPlus
+ChessPlusPlus, like SFML, uses CMake to generate project files for your system.
+
+First, you need to download the ChessPlusPlus project - you can do this either via [the official repo](https://github.com/cpluspluscom/ChessPlusPlus), or via one of the forks if you want to test someone else's version (e.g. [LB's version](https://github.com/LB--/ChessPlusPlus)). Navigate to one using the web interface, and n the right-hand side of the screen, choose to download the repository:
+
+![](http://i.imgur.com/xaG6HSX.png)
+
+Once you've downloaded it, extract the archive somehwre. For myself, I have extracted the archive to `C:\Users\Nicholas\Code\`, and in the Code folder there is now a folder called `ChessPlusPlus-lb-refactor` (or `ChessPlusPlus-master` if you used the official repo). Navigate into this folder, and within it create a folder called `build`, but don't enter it yet, as we're not done.
+
+In the lib folder, notice that the SFML and json-parser folders are empty - we took care of SFML already, but we need to get JSON-parser. On the web interface for whichever repository you chose to download, go into the lib folder and click on the commit hash next to json-parser:
+
+![](http://i.imgur.com/CvpNG5Y.png)
+
+This will take you to the correct version of json-parser to use. On the right-hand side of the screen, choose to download the repository:
+
+![](http://i.imgur.com/xaG6HSX.png)
+
+When the archive opens, don't extract it - instead, navigate inside the json-parser-master folder and copy all the files into the `/lib/json-parser/` folder. After this, go back out of the lib folder, and enter the build folder we made earlier.
+
+Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
+
+![](http://i.imgur.com/tP4rPKO.png)
+
 ...
