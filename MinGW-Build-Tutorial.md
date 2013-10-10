@@ -106,5 +106,11 @@ This will take you to the correct version of SFML to use. On the right-hand side
 
 Once you've downloaded it, extract the archive to a path with no spaces in any part of the path (as with boost). For myself, I have extracted the archive to `C:\Users\Nicholas\Code\`, and in the Code folder there is now a folder called `SFML-*` where * is the commit hash.
 
+Open the new folder and then create a new folder within it called "build", and go into this folder. Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
+
+(missing image)
+
+Next,
+
 ## Building & Running ChessPlusPlus
 ...
