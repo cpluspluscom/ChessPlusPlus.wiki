@@ -171,3 +171,14 @@ And this is the command line I use on my 64-bit system:
 cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="C:/Program Files (x86)/SFML" -DBOOST_ROOT="C:\MinGW" ../
 ```
 Note: it's OK to mix forward and reverse slashes on Windows, they are treated the same. On other operating systems, however, always use forward slashes.
+
+After running the appropriate command, run this to actually compile and link ChessPlusPlus:
+```bat
+mingw32-make
+```
+
+After having successfully compiled and linked ChessPlusPlus, run `cd ../` in the console window to go up one directory, then run this command to test out ChessPlusPlus for yourself:
+```bat
+"./build/chesspp.exe"
+```
+If it runs, try playing a game of chess against yourself or a friend. If it crashes, figure out the simplest way to reproduce it, then open an issue in the repository you tried out, including the content of `debug_log.log`, `debug_err.log`, and `debug_out.log`. Enjoy!
