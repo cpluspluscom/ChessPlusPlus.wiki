@@ -47,7 +47,15 @@ http://nuwen.net/mingw.html
 
 After installation, you need to navigate to `C:/MinGW/bin/` and find the file `make.exe` - copy and paste this, and rename the copy to `mingw32-make.exe`. This will allow CMake to recognize that you have MinGW installed. You should also still have the original `make.exe` - don't delete it, you will want both.
 
-After this, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
+Next, we need to add MinGW to your system PATH variable. This is an advanced step and can be dangerous if you mess up, so be careful!
+
+Open your start menu and right click on "Computer" and choose "Properties". On the left hand side of the window that opens, choose "Advanced System Settings". In the new window that opens, click the "Environment Variables..." button. Scroll down in the lower list to find the PATH variable:
+
+![](http://i.imgur.com/9yJ9NwT.png)
+
+Double-click it or click the "Edit..." button, then carefully, at the very beginning of the text, add a semi-colon, and then before the semi-colon, add the text "C:\MinGW\bin" without quotes. It will look similar to the screenshot above.
+
+After this, press OK out of all the winds and press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
 ```
 g++ --version
 ```
