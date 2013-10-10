@@ -108,9 +108,17 @@ Once you've downloaded it, extract the archive to a path with no spaces in any p
 
 Open the new folder and then create a new folder within it called "build", and go into this folder. Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
 
-![](http://i.imgur.com/A3NHgOe.png)
+![](http://i.imgur.com/piC2lyo.png)
 
-Next,
+Next, paste in this command to have CMake generate makefiles for MinGW:
+```bat
+cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DBUILD_SHARED_LIBS=0 ../
+```
+After this, paste this command to have MinGW build SFML and install it for you:
+```bat
+mingw32-make install
+```
+If you encounter an error with sfml-main,
 
 ## Building & Running ChessPlusPlus
 ...
