@@ -1,3 +1,5 @@
+**NOTICE: This tutorial is still under construction, and may be incomplete!**
+
 This tutorial teaches you how to:
 * Download and install MinGW
 * Download and build Boost (unless you have a 64-bit computer)
