@@ -63,5 +63,42 @@ Make sure you choose to add CMake to the system PATH. If you are not given this 
 ## Downloading & Building Boost (32-bit only)
 Note: skip this step entirely if you have a 64-bit computer.
 
+Boost is a large library for doing everything you could ever want to do in C++ - it is the go-to library for just about everything. Boost is used in ChessPlusPlus, so to get started, download the latest version:
+
+http://www.boost.org/users/download/
+
+Once you've downloaded it, extract it to somewhere in a path with no spaces in any part of the path. For myself, I have extracted the archive to `C:\Users\Nicholas\Code\`, and in the Code folder there is now a folder called `boost_1_54_0` (the version number may be higher for you).
+
+Open the new folder and then press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
+
+(missing image)
+
+Next, paste in each of these commands and hit enter:
+```bat
+bootstrap.bat mingw
+```
+After this, paste and run:
+```bat
+b2 toolset=gcc variant=release link=static
+```
+This will take a long time, as you're compiling all of boost. Check the console window periodically to see if it has finished. Once it has finished, you can close the console window and move on to the next step.
+
 ## Downloading & Building SFML
-Note: you must perform this step whether you have 32 or 64 bit.
+SFML, an acronym for `**S**imple and **F**ast **M**ultimedia **L**ibrary", is a fast and simple library for multimedia, such as graphics, sounds, networking, and more. Like boost, it is written in C++ for C++.
+
+The correct version of SFML to use is included in the ChessPlusPlus repository - navigate to the lib folder using the online interface:
+
+https://github.com/cpluspluscom/ChessPlusPlus/tree/master/lib
+
+Click on the commit hash next to SFML:
+
+![](http://i.imgur.com/BO1MRwU.png)
+
+This will take you to the correct version of SFML to use. On the right-hand side of the screen, choose to download the repository:
+
+![](http://i.imgur.com/xaG6HSX.png)
+
+Once you've downloaded it, extract the archive to a path with no spaces in any part of the path (as with boost). For myself, I have extracted the archive to `C:\Users\Nicholas\Code\`, and in the Code folder there is now a folder called `SFML-*` where * is the commit hash.
+
+## Building & Running ChessPlusPlus
+...
