@@ -77,7 +77,7 @@ Once you've downloaded it, extract it to somewhere in a path with no spaces in a
 
 Open the new folder and then press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
 
-(missing image)
+![](http://i.imgur.com/cQ6q8jy.png)
 
 Next, paste in each of these commands and hit enter:
 ```bat
@@ -108,7 +108,7 @@ Once you've downloaded it, extract the archive to a path with no spaces in any p
 
 Open the new folder and then create a new folder within it called "build", and go into this folder. Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
 
-(missing image)
+![](http://i.imgur.com/A3NHgOe.png)
 
 Next,
 
