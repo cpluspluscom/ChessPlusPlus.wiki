@@ -1,8 +1,8 @@
 This tutorial teaches you how to:
 * Download and install MinGW
-* Download and build Boost with MinGW (unless you have a 64-bit computer)
+* Download and build Boost (unless you have a 64-bit computer)
 * Download, build, and install SFML
-* Build ChessPlusPlus
+* Build and Run ChessPlusPlus
 
 ## Installing MinGW for 32-bit Computers
 MinGW, short for "**Min**imalist **G**CC for **W**indows", is a compiler for Windows based on the GCC compiler.
