@@ -58,6 +58,8 @@ Simply download and install the latest version of CMake:
 
 http://www.cmake.org/cmake/resources/software.html (Look under "Binary Distributions" for Windows)
 
+Make sure you choose to add CMake to the system PATH. If you are not given this option, you will have to do it yourself - just be careful!
+
 ## Downloading & Building Boost (32-bit only)
 Note: skip this step entirely if you have a 64-bit computer.
 
