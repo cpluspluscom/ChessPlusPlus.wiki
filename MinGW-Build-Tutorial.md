@@ -87,7 +87,9 @@ After this, paste and run:
 ```bat
 b2 toolset=gcc variant=release link=static
 ```
-This will take a long time, as you're compiling all of boost. Check the console window periodically to see if it has finished. Once it has finished, you can close the console window and move on to the next step.
+This will take a long time, as you're compiling all of boost. Check the console window periodically to see if it has finished. Once it has finished, you can close the console window and move on to the next step. When it has finished, it will look similar to this:
+
+![](http://i.imgur.com/Ef7KpGr.png)
 
 ## Downloading & Building SFML
 SFML, an acronym for `**S**imple and **F**ast **M**ultimedia **L**ibrary", is a fast and simple library for multimedia, such as graphics, sounds, networking, and more. Like boost, it is written in C++ for C++.
