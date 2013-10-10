@@ -19,6 +19,20 @@ Install the manager, and when the window opens, make sure you install at least t
 
 Then, from the menu, choose "Installation" -> "Apply Changes", then click "Apply". Then, you just have to wait for everything to be downloaded and installed for you. While you wait, you can also read through later steps so you know what you're in for.
 
+Once everything is installed, you can close the manager window. Next, we need to add MinGW to your system PATH variable. This is an advanced step and can be dangerous if you mess up, so be careful!
+
+Open your start menu and right click on "Computer" and choose "Properties". On the left hand side of the window that opens, choose "Advanced System Settings". In the new window that opens, click the "Environment Variables..." button. Scroll down in the lower list to find the PATH variable:
+
+![](http://i.imgur.com/9yJ9NwT.png)
+
+Double-click it or click the "Edit..." button, then carefully, at the very beginning of the text, add a semi-colon, and then before the semi-colon, add the text "C:\MinGW\bin" without quotes. It will look similar to the screenshot above.
+
+After this, click OK out of all the windows, and press WinKey+R - a "Run" dialog appears, type "cmd" wthout quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
+```
+g++ --version
+```
+![](http://i.imgur.com/a1PS7hq.png)
+
 ## Installing MinGW for 64-bit Computers
 This is significantly easier, since there is a distribution known as "nuwen MinGW" which has boost already included, among other things.
 
