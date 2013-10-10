@@ -1,5 +1,3 @@
-**NOTICE: This tutorial is still under construction, and may be incomplete!**
-
 This tutorial teaches you how to:
 * Download and install MinGW
 * Download and install CMake
