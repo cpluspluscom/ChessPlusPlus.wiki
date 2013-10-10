@@ -2,6 +2,7 @@
 
 This tutorial teaches you how to:
 * Download and install MinGW
+* Download and install CMake
 * Download and build Boost (unless you have a 64-bit computer)
 * Download, build, and install SFML
 * Build and Run ChessPlusPlus
@@ -41,6 +42,15 @@ This is significantly easier, since there is a distribution known as "nuwen MinG
 To download and install, simply download nuwen MinGW from here:
 
 http://nuwen.net/mingw.html
+
+After installation, you need to navigate to `C:/MinGW/bin/` and find the file `make.exe` - copy and paste this, and rename the copy to `mingw32-make.exe`. This will allow CMake to recognize that you have MinGW installed.
+
+## Downloading & Installing CMake
+CMake, short for "**C**ross-patform **Make**", is a tool that allows projects to easily be built with a multitude of compilers on a multitude of systems. You need CMake for both SFML and ChessPlusPlus.
+
+Simply download and install the latest version of CMake:
+
+http://www.cmake.org/cmake/resources/software.html (Look under "Binary Distributions" for Windows)
 
 ## Downloading & Building Boost (32-bit only)
 Note: skip this step entirely if you have a 64-bit computer.
