@@ -149,4 +149,25 @@ Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit 
 
 ![](http://i.imgur.com/tP4rPKO.png)
 
-...
+Now, modify this command to fill in the blanks and paste it into the console:
+```bat
+cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="<SFML Installation>" -DBOOST_ROOT="<Boost Directory>" ../
+```
+If your SFML installed to "Program Files (x86)", then replace <SFML Installation> with `C:/Program Files (x86)/SFML`
+
+If your SFML installed to "Program Files", then replace <SFML Installation with `C:/Program Files/SFML`
+
+If you have a 32-bit computer, replace <Boost Directory> with wherever you extracted boost - in my case this would be `C:\Users\Nicholas\Code\boost_1_54_0`.
+
+If you have a 64-bit computer, replace <Boost Directory> with `C:\MinGW`.
+
+As an example, here is the command line I use on my 32-bit system:
+```bat
+cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="C:/Program Files/SFML" -DBOOST_ROOT="C:\Users\Nicholas\Code\boost_1_54_0" ../
+```
+And this is the command line I use on my 64-bit system:
+
+```bat
+cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="C:/Program Files (x86)/SFML" -DBOOST_ROOT="C:\MinGW" ../
+```
+Note: it's OK to mix forward and reverse slashes on Windows, they are treated the same. On other operating systems, however, always use forward slashes.
