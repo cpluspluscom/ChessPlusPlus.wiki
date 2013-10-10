@@ -7,7 +7,7 @@ This tutorial teaches you how to:
 * Build and Run ChessPlusPlus
 
 ## Installing MinGW for 32-bit Computers
-MinGW, short for "**Min**imalist **G**CC for **W**indows", is a compiler for Windows based on the GCC compiler.
+MinGW, short for "**Min**imalist **G**CC for **W**indows", is a compiler for Windows based on the GCC compiler. If you have a 64-bit computer, skip this step and go to [the step for 64-bit computers](MinGW-Build-Tutorial#installing-mingw-for-64-bit-computers) instead.
 
 To start, download the MinGW installer from here:
 
