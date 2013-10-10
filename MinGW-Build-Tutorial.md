@@ -60,6 +60,12 @@ http://www.cmake.org/cmake/resources/software.html (Look under "Binary Distribut
 
 Make sure you choose to add CMake to the system PATH. If you are not given this option, you will have to do it yourself - just be careful!
 
+After this, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
+```
+cmake --version
+```
+![](http://i.imgur.com/l8NhOFV.png)
+
 ## Downloading & Building Boost (32-bit only)
 Note: skip this step entirely if you have a 64-bit computer.
 
