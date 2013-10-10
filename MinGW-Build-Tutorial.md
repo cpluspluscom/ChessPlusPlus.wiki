@@ -122,7 +122,9 @@ After this, paste this command to have MinGW build SFML and install it for you:
 ```bat
 mingw32-make install
 ```
-If you encounter an error with sfml-main,
+If you encounter an error with sfml-main, navigate to `SFML-*\src\SFML\Main\` and open `SFML_Main.cpp`, the at the end of line 33 which reads `#if defined(_WIN32)`, add `&& 0` to the end so it reads `#if defined(_WIN32) && 0`. This is a workaround for certain environments where `_WIN32` is defined but `__argc` and `__argv` are not. Then, re-run `mingw32-make install`.
+
+After this, it should copy files to your Program Files folder in an SFML subfolder. Keep track of whether this is `Program Files` or `Program Files (x86)` - you will use it in the next step, which you may now go on to.
 
 ## Building & Running ChessPlusPlus
 ...
