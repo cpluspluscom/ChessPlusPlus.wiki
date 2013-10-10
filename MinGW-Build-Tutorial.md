@@ -7,6 +7,8 @@ This tutorial teaches you how to:
 * Download, build, and install SFML
 * Build and Run ChessPlusPlus
 
+Note: if at any time you encounter an error about missing a `libiconv-2.dll` file, you can download my copy [here](https://www.dropbox.com/s/3rsbsx5o5jrh5kq/libiconv-2.dll) until the bug is fixed. Place it in your MinGW bin folder (usually `C:\MinGW\bin\`).
+
 ## Installing MinGW for 32-bit Computers
 MinGW, short for "**Min**imalist **G**CC for **W**indows", is a compiler for Windows based on the GCC compiler. If you have a 64-bit computer, skip this step and go to [the step for 64-bit computers](MinGW-Build-Tutorial#installing-mingw-for-64-bit-computers) instead.
 
