@@ -1,3 +1,5 @@
+**This tutorial is for Windows users.**
+
 This tutorial teaches you how to:
 * Download and install MinGW
 * Download and install CMake
