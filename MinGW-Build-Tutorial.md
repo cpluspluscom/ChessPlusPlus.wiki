@@ -28,7 +28,7 @@ Open your start menu and right click on "Computer" and choose "Properties". On t
 
 Double-click it or click the "Edit..." button, then carefully, at the very beginning of the text, add a semi-colon, and then before the semi-colon, add the text "C:\MinGW\bin" without quotes. It will look similar to the screenshot above.
 
-After this, click OK out of all the windows, and press WinKey+R - a "Run" dialog appears, type "cmd" wthout quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
+After this, click OK out of all the windows, and press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
 ```
 g++ --version
 ```
@@ -43,7 +43,13 @@ To download and install, simply download nuwen MinGW from here:
 
 http://nuwen.net/mingw.html
 
-After installation, you need to navigate to `C:/MinGW/bin/` and find the file `make.exe` - copy and paste this, and rename the copy to `mingw32-make.exe`. This will allow CMake to recognize that you have MinGW installed.
+After installation, you need to navigate to `C:/MinGW/bin/` and find the file `make.exe` - copy and paste this, and rename the copy to `mingw32-make.exe`. This will allow CMake to recognize that you have MinGW installed. You should also still have the original `make.exe` - don't delete it, you will want both.
+
+After this, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type the following command and verify that you've done all the steps correctly up to now:
+```
+g++ --version
+```
+![](http://i.imgur.com/3YzZxVX.png)
 
 ## Downloading & Installing CMake
 CMake, short for "**C**ross-patform **Make**", is a tool that allows projects to easily be built with a multitude of compilers on a multitude of systems. You need CMake for both SFML and ChessPlusPlus.
