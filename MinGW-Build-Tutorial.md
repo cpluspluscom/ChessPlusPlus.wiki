@@ -97,7 +97,7 @@ After this, paste and run:
 ```bat
 b2 toolset=gcc variant=release link=static --with-system --with-filesystem
 ```
-This will take a long time, as you're compiling all of boost. Check the console window periodically to see if it has finished. Once it has finished, you can close the console window and move on to the next step. When it has finished, it will look similar to this:
+Check the console window periodically to see if it has finished. Once it has finished, you can close the console window and move on to the next step. When it has finished, it will look similar to this:
 
 ![](http://i.imgur.com/Ef7KpGr.png)
 
