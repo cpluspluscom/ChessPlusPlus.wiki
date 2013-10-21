@@ -20,7 +20,7 @@ Install the manager, and when the window opens, make sure you install at least t
 
 ![](http://i.imgur.com/9MgOwrx.png)
 
-Then, from the menu, choose "Installation" -> "Apply Changes", then click "Apply". Then, you just have to wait for everything to be downloaded and installed for you. While you wait, you can also read through later steps so you know what you're in for.
+Then, from the menu, choose "Installation" -&gt; "Apply Changes", then click "Apply". Then, you just have to wait for everything to be downloaded and installed for you. While you wait, you can also read through later steps so you know what you're in for.
 
 Once everything is installed, you can close the manager window. Next, we need to add MinGW to your system PATH variable. This is an advanced step and can be dangerous if you mess up, so be careful!
 
@@ -151,7 +151,7 @@ This will take you to the correct version of json-parser to use. On the right-ha
 
 ![](http://i.imgur.com/xaG6HSX.png)
 
-When the archive opens, don't extract it - instead, navigate inside the json-parser-master folder and copy all the files into the `/lib/json-parser/` folder. After this, go back out of the lib folder, and enter the build folder we made earlier.
+When the archive opens, don't extract it - instead, navigate inside the json-parser-&lt;commit hash&gt; folder and copy all the files into the `/lib/json-parser/` folder. After this, go back out of the lib folder, and enter the build folder we made earlier.
 
 Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit enter. A console window should appear - in this, type "cd " without quotes, but with the space, and then copy and paste the path to the boost folder into the console window. You cannot paste into the console window with Ctrl+V - instead, right click anywhere on the console window and choose "Paste". Then, hit enter. Your screen should look something like this:
 
@@ -159,15 +159,15 @@ Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit 
 
 Now, modify this command to fill in the blanks and paste it into the console:
 ```bat
-cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="<SFML Installation>" -DBOOST_ROOT="<Boost Directory>" ../
+cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="&lt;SFML Installation&gt;" -DBOOST_ROOT="&lt;Boost Directory&gt;" ../
 ```
-If your SFML installed to "Program Files (x86)", then replace <SFML Installation> with `C:/Program Files (x86)/SFML`
+If your SFML installed to "Program Files (x86)", then replace &lt;SFML Installation&gt; with `C:/Program Files (x86)/SFML`
 
-If your SFML installed to "Program Files", then replace <SFML Installation with `C:/Program Files/SFML`
+If your SFML installed to "Program Files", then replace &lt;SFML Installation with `C:/Program Files/SFML`
 
-If you have a 32-bit computer, replace <Boost Directory> with wherever you extracted boost - in my case this would be `C:\Users\Nicholas\Code\boost_1_54_0`.
+If you have a 32-bit computer, replace &lt;Boost Directory&gt; with wherever you extracted boost - in my case this would be `C:\Users\Nicholas\Code\boost_1_54_0`.
 
-If you have a 64-bit computer, replace <Boost Directory> with `C:\MinGW`.
+If you have a 64-bit computer, replace &lt;Boost Directory&gt; with `C:\MinGW`.
 
 As an example, here is the command line I use on my 32-bit system:
 ```bat
