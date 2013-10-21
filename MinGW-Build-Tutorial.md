@@ -159,7 +159,7 @@ Now, press WinKey+R - a "Run" dialog appears, type "cmd" without quotes and hit 
 
 Now, modify this command to fill in the blanks and paste it into the console:
 ```bat
-cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="&lt;SFML Installation&gt;" -DBOOST_ROOT="&lt;Boost Directory&gt;" ../
+cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_ROOT="<SFML Installation>" -DBOOST_ROOT="<Boost Directory>" ../
 ```
 If your SFML installed to "Program Files (x86)", then replace &lt;SFML Installation&gt; with `C:/Program Files (x86)/SFML`
 
