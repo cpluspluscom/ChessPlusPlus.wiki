@@ -163,7 +163,7 @@ cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE  -DSTATIC_BUILD=1 -DSFML_R
 ```
 If your SFML installed to "Program Files (x86)", then replace &lt;SFML Installation&gt; with `C:/Program Files (x86)/SFML`
 
-If your SFML installed to "Program Files", then replace &lt;SFML Installation with `C:/Program Files/SFML`
+If your SFML installed to "Program Files", then replace &lt;SFML Installation&gt; with `C:/Program Files/SFML`
 
 If you have a 32-bit computer, replace &lt;Boost Directory&gt; with wherever you extracted boost - in my case this would be `C:\Users\Nicholas\Code\boost_1_54_0`.
 
