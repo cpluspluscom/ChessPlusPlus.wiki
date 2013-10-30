@@ -1,4 +1,4 @@
-Welcome to the ChessPlusPlus wiki! This is a [http://www.cplusplus.com/ cplusplus.com] community project to show the power and elegance of C++11, SFML, and boost.
+Welcome to the ChessPlusPlus wiki! This is a [http://www.cplusplus.com/ cplusplus.com] community project to show the power and elegance of C++11, SFML, and boost. It was [[History|started in mid-February]] of 2013.
 
 Check out the information on [[Building]] and on the [[Design]] of the project.
 
