@@ -92,8 +92,10 @@ It's worth noting that any future call to TextureManager::load for the same imag
 All of the code snippets above can be pieced together to easily load an image who's path is stored in graphics.json.
 ```cpp
 config::GraphicsConfig gfx_config;
-sf::Texture &splash = TextureManager::instance().load(gfx_config.spritePath("chesspp", "title screen", "splash"));
+sf::Texture &splash = TextureManager::instance().load(gfx_config.spritePath("title screen", "splash"));
 ```
+
+Note, you do NOT pass "chesspp" to this method. GraphicsConfig::spritePath() supplies it for you. If you do, the path will be invalid and your resource will not load.
 
 ##When things go wrong!
 If for some reason you supply GraphicsConfig::spritePath with an invalid path, or it can't resolve yours, it will return the value stored in "chesspp/missing", which is currently the path to a graphic to load for missing content. If this image is displaying instead of yours, double check your json file and call the GraphicsConfig::spritePath to make sure the paths match up. 
