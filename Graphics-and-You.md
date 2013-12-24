@@ -30,7 +30,7 @@ Example: After adding a graphic for the title screen, the hypothetical graphics.
         
         "title screen":
         {
-            "splash": "res/img/title screen/splash.jpg"
+            "splash": "res/img/title screen/splash.png"
         }
     }
 }
@@ -48,7 +48,7 @@ Consider the following json file:
     {
         "title screen":
         {
-            "splash": "res/img/title screen/splash.jpg"
+            "splash": "res/img/title screen/splash.png"
         }
     }
 }
@@ -69,7 +69,7 @@ std::string splash_path = gfx_config.spritePath("chesspp", "title screen", "spla
                     // Notice here each node is a separate parameter. ----------|
                     // spritePath uses variadic templates to deduce as many parameters as necessary.
                     
-// `splash_path` now contains the string "res/img/title screen/splash.jpg"
+// `splash_path` now contains the string "res/img/title screen/splash.png"
 ```
 If you think of it like a directory structure, `spritePath("chesspp", "title screen", "splash")` will return the data located at `chesspp/title screen/splash/` in graphics.json.
 
