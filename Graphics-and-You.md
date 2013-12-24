@@ -94,3 +94,8 @@ All of the code snippets above can be pieced together to easily load an image wh
 config::GraphicsConfig gfx_config;
 sf::Texture &splash = TextureManager::instance().load(gfx_config.spritePath("chesspp", "title screen", "splash"));
 ```
+
+##When things go wrong!
+If for some reason you supply GraphicsConfig::spritePath with an invalid path, or it can't resolve yours, it will return the value stored in "chesspp/missing", which is currently the path to a graphic to load for missing content. If this image is displaying instead of yours, double check your json file and call the GraphicsConfig::spritePath to make sure the paths match up. 
+
+If something else is going wrong, check the log file. Texture manager will log when it loads/deletes a texture. 
