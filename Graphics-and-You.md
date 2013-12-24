@@ -28,9 +28,9 @@ Example: After adding a graphic for the title screen, the hypothetical graphics.
           //... the other stuff that's on board. Taken out for space
         },
         
-        "title_screen":
+        "title screen":
         {
-            "splash": "res/img/title_screen/splash.jpg"
+            "splash": "res/img/title screen/splash.jpg"
         }
     }
 }
@@ -46,9 +46,9 @@ Consider the following json file:
 {
     "chesspp":
     {
-        "title_screen":
+        "title screen":
         {
-            "splash": "res/img/title_screen/splash.jpg"
+            "splash": "res/img/title screen/splash.jpg"
         }
     }
 }
@@ -64,14 +64,14 @@ config::GraphicsConfig gfx_config; //create an instance of GraphicsConfig.
 
 // GraphicsConfig::spritePath returns the path that's located 
 // at whatver place in the json tree specified. 
-std::string splash_path = gfx_config.spritePath("chesspp", "title_screen", "splash");
+std::string splash_path = gfx_config.spritePath("chesspp", "title screen", "splash");
                     //                                                          ^
                     // Notice here each node is a separate parameter. ----------|
                     // spritePath uses variadic templates to deduce as many parameters as necessary.
                     
-// `splash_path` now contains the string "res/img/title_screen/splash.jpg"
+// `splash_path` now contains the string "res/img/title screen/splash.jpg"
 ```
-If you think of it like a directory structure, `spritePath("chesspp", "title_screen", "splash")` will return the data located at `chesspp/title_screen/splash/` in graphics.json.
+If you think of it like a directory structure, `spritePath("chesspp", "title screen", "splash")` will return the data located at `chesspp/title screen/splash/` in graphics.json.
 
 So now that I have the sprite path, how do I load and use that image? That's what TextureManager is for.
 
@@ -84,7 +84,7 @@ Because it's important that TextureManager exists only once and must be accessed
 
 Thus, creating an sf::Texture from an image is simplified to the following:
 ```cpp
-sf::Texture &splash = TextureManager::instance().load("res/img/title_screen/splash.png");
+sf::Texture &splash = TextureManager::instance().load("res/img/title screen/splash.png");
 ```
 It's worth noting that any future call to TextureManager::load for the same image path _will not_ reload the image from the disk again, it returns a reference to the already loaded texture. So no need to worry about polluting memory here. 
 
@@ -92,5 +92,5 @@ It's worth noting that any future call to TextureManager::load for the same imag
 All of the code snippets above can be pieced together to easily load an image who's path is stored in graphics.json.
 ```cpp
 config::GraphicsConfig gfx_config;
-sf::Texture &splash = TextureManager::instance().load(gfx_config.spritePath("chesspp", "title_screen", "splash"));
+sf::Texture &splash = TextureManager::instance().load(gfx_config.spritePath("chesspp", "title screen", "splash"));
 ```
