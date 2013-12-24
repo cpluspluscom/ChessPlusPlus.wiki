@@ -1,3 +1,5 @@
+_An article by [@Thumperrr](https://github.com/Thumperrr)._
+
 ## Preface
 It's come to my attention that there's very little documentation on how graphics and graphic related resources are handled in this project. To a new set of eyes it might seem pretty obscure by just looking through the code. 
 The graphics are set up in a rather neat way, though. The goal of this readme is to discuss the overall system that's already in place, and how they should be handled in supplementary code.
