@@ -64,9 +64,9 @@ config::GraphicsConfig gfx_config; //create an instance of GraphicsConfig.
 
 // GraphicsConfig::spritePath returns the path that's located 
 // at whatver place in the json tree specified. 
-std::string splash_path = gfx_config.spritePath("chesspp", "title screen", "splash");
-                    //                                                          ^
-                    // Notice here each node is a separate parameter. ----------|
+std::string splash_path = gfx_config.spritePath("title screen", "splash");
+                    //                                                ^
+                    // Notice here each node is a separate parameter. |
                     // spritePath uses variadic templates to deduce as many parameters as necessary.
                     
 // `splash_path` now contains the string "res/img/title screen/splash.png"
