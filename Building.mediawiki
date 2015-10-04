@@ -24,13 +24,13 @@ Pass these options to the CMake command line when first generating the project f
 * <tt>-DBoost_USE_STATIC_LIBS=ON</tt> tells CMake that you build Boost statically and thus need to link to it statically. On Windows this option is not automatically detected.
 
 == [http://www.mingw.org/ MinGW] Example ==
+We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost made especially for you. Use at least version 13.1 (with GCC 5.2 and Boost 1.59).
 * <tt>mkdir build && cd build</tt>
 * <tt>cmake -G "MinGW Makefiles" ..</tt> or <tt>cmake -G "Unix Makefiles" ..</tt> (whichever works on your system)
 * <tt>cmake --build .</tt>
-We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost built especially for you. Use at least version 13.1 (with GCC 5.2 and Boost 1.59).
 
-== Visual Studio ==
-Use at least Visual Studio 2015.
+== [https://www.visualstudio.com/ Visual Studio 2015] Example ==
+Use at least Visual Studio 2015 - older versions don't have the necessary C++14 language and standard library support.
 * <tt>mkdir build && cd build</tt>
 * <tt>cmake -G "Visual Studio 14 2015 Win64" ..</tt> or <tt>cmake -G "Visual Studio 14 2015" ..</tt> (whichever works on your system)
 * <tt>cmake --build .</tt> or open the solution file and use the IDE to build.
