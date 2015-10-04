@@ -1,44 +1,49 @@
-Building the project is relatively simple. '''If you have no experience with building, [[MinGW Build Tutorial|start here]].''' Firstly, you need to make sure you have [http://www.boost.org/ boost 1.x] and [http://www.sfml-dev.org/ SFML 2.x] installed and built properly - SFML is included with the project as a submodule that references a working version, if you want to can init and update the submodules to get the code (or <tt>git clone --recursive</tt>). For boost, you will have to build and install it yourself or use a pre-made distribution. We recommend at least version 1.54.0
+Building the project is relatively simple. '''If you have no experience with building, [[MinGW Build Tutorial|start here]].''' Firstly, you need to make sure you have [http://www.boost.org/ boost 1.x] and [http://www.sfml-dev.org/ SFML 2.x] installed and built properly - SFML is included with the project as a submodule that references the version this project works with, thus you can init and update the submodules to get the code (or <tt>git clone --recursive</tt>). For boost, you will have to build and install it yourself or use a pre-made distribution. We recommend at least version 1.59.0
 
-Note that the executable must be placed in the same folder as config.json - the program gets resource paths based off of that location. If the executable is run from any other location, the program will error out. (You can also adjust the program's working directory and run it from anywhere)
+Note that the executable must be placed in the same folder as the <tt>config/</tt> and <tt>res/</tt> directories. If the executable is run from any other location, the program will error out.
 
-The project uses [http://www.cmake.org/ CMake 2.8+] to generate makefiles or project files of your choice. Make sure you <tt>git checkout cmake</tt> after cloning to us CMake. Most compilers can use the default settings - it will assume you have SFML and json-parser installed to the lib folder as expected, and that you have boost installed properly in your environment. You can override each path as shown in the configuration options below.
+The project uses [http://www.cmake.org/ CMake 3.3+] to generate makefiles or project files of your choice. Most compilers can use the default settings - it will assume you have SFML and boost installed properly in your environment. You can override each path as shown in the configuration options below.
 
 Scroll to the bottom of the page for a handy batch script for Windows users. If you're not a Windows user you probably know how to adapt it to your system or write your own.
 
 __NOTOC__
 
 == Configuration Options ==
-Pass these to the commandline:
-* <tt>DCMAKE_BUILD_TYPE=Release</tt> or <tt>DCMAKE_BUILD_TYPE=Debug</tt> - controls whether the build is for release mode or debug mode.
-* <tt>-DSTATIC_BUILD=1</tt> - link statically to libraries like SFML and Boost instead of dynamically.
-* <tt>-DJSONLIB=path</tt> set an alternate path for json-parser
-* <tt>-DBOOSTLIB=path</tt> set an alternate path for Boost
-* <tt>-DSFMLLIB=path</tt> set an alternate path for SFML
+Pass these options to the CMake command line when first generating the project files.
 
-== [http://www.mingw.org/ MinGW] ==
-* <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_FLAGS="-std=c++11" .</tt>
-* <tt>mingw32-make</tt> or <tt>make</tt>
-We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost built especially for you. Use at least version 2.8.x
+=== ChessPlusPlus ===
+* <tt>-DCHESSPP_REDIRECT_OUTPUT=ON</tt> will force redirecting stdout and sterr to files, useful on Windows.
+** <tt>-DCHESSPP_TRUNC_LOGS=ON</tt> will cause the aforementioned files to be cleared on each startup.
 
-== [http://clang.llvm.org/ CLang++] ==
-On Windows, we recommend that you use clang++ in combination with MinGW. The latest versions of clang no longer include binaries that work with MinGW on Windows, instead you have to build clang yourself. This can be a daunting task, but if you ask LB he might help. The generator you have to use to build ChessPlusPlus with your clang installation is "MinGW Makefiles", but we will be instructing it to use clang as the compiler (the linker, resource compiler, etc. will still default to MinGW).
-* <tt>cmake -G "MinGW Makefiles" -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 .</tt>
-* <tt>make</tt> or <tt>mingw32-make</tt>
-Use at least clang 3.x
+=== SFML Configuration ===
+* <tt>-DSFML_ROOT=path/to/sfml</tt> tells CMake where to find SFML if you don't have it installed to a normal location.
+* <tt>-DSFML_STATIC_LIBRARIES=ON</tt> tells CMake that you built SFML statically and thus need to link to it statically. The default is dynamic linking (DLLs on Windows).
+
+=== Boost Configuration ===
+* <tt>-DBOOST_ROOT=path/to/boost</tt> tells CMake where to find Boost if you don't have it installed to a normal location.
+* <tt>-DBoost_USE_STATIC_LIBS=ON</tt> tells CMake that you build Boost statically and thus need to link to it statically. On Windows this option is not automatically detected.
+
+== [http://www.mingw.org/ MinGW] Example ==
+* <tt>mkdir build && cd build</tt>
+* <tt>cmake -G "MinGW Makefiles" ..</tt> or <tt>cmake -G "Unix Makefiles" ..</tt> (whichever works on your system)
+* <tt>cmake --build .</tt>
+We recommend that you use the [http://nuwen.net/mingw.html nuwen MinGW] distribution as it includes a pre-built boost built especially for you. Use at least version 13.1 (with GCC 5.2 and Boost 1.59).
 
 == Visual Studio ==
-The ChessPlusPlus project uses C++11 heavily, and unfortunately no version of Visual Studio fully supports all of the features we use. We considered supporting it at first, but it would just be too limiting. When Microsoft catches up, cmake already has support for building MSVC project files for you (and it will be the default if you have Visual Studio installed on Windows). If MSVC can build the project without issue, let us know and edit this section.
+Use at least Visual Studio 2015.
+* <tt>mkdir build && cd build</tt>
+* <tt>cmake -G "Visual Studio 14 2015 Win64" ..</tt> or <tt>cmake -G "Visual Studio 14 2015" ..</tt> (whichever works on your system)
+* <tt>cmake --build .</tt> or open the solution file and use the IDE to build.
 
 == Other ==
 [https://www.google.com/ Click here] for information on compiling with other compilers and platforms.
 
 == Windows Batch Script ==
-This convenient batch script it useful for quickly building and/or developing the project. Place it in the root ChessPlusPlus folder with whatever name you like (e.g. <tt>build.dat</tt>) and run it - it will clear/create a folder called <tt>build</tt>, run CMake, and then run <tt>make</tt> for you. After this the console will stay open allowing you to <tt>cls && make</tt> over and over as you develop the project. If files are added or removed, you need to close the window and run the script again to re-run CMake.
+This convenient batch script it useful for quickly building and/or developing the project. Place it in the root ChessPlusPlus folder with whatever name you like (e.g. <tt>build.dat</tt>) and run it - it will clear/create a folder called <tt>build</tt>, run CMake, and then build for you. After this the console will stay open allowing you to <tt>cls && cmake --build .</tt> over and over as you develop the project.
 ```bat
 del /s /f /q .\build\* && for /f %%f in ('dir /ad /b .\build\ ') do rd /s /q .\build\%f
 title ChessPlusPlus-Build && mkdir build
-cd build && cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_FLAGS="-std=c++11" -DSTATIC_BUILD=1 ../
-cmd /k "mingw32-make"
+cd build && cmake -G "MinGW Makefiles" ..
+cmd /k "cmake --build ."
 ```
-Obviously you will need to edit some commands to fine-tune it to your environment and preferences. For example, if you don't want to build with clang, change or remove the definitions that tell CMake what compiler to use. If your make command is just <tt>make</tt> and not <tt>mingw32-make</tt>, change it!
+Obviously you will need to edit some commands to fine-tune it to your environment and preferences.
