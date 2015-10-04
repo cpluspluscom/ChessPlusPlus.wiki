@@ -2,7 +2,7 @@ Welcome to the ChessPlusPlus wiki! This is a [http://www.cplusplus.com/ cplusplu
 
 Check out the information on [[Building]] and on the [[Design]] of the project, as well as [[Graphics and You]].
 
-Development discussion happens on Gitter: [![Join the chat at https://gitter.im/cpluspluscom/ChessPlusPlus](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cpluspluscom/ChessPlusPlus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+Development discussion happens on [https://gitter.im/cpluspluscom/ChessPlusPlus Gitter].
 
 There is also the [http://cpluspluscom.GitHub.IO/ChessPlusPlus/ website] hosted by GitHub Pages, which is focused on maintaining game content. This wiki is focused on maintaining information on coding for the project.
 
