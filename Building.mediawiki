@@ -11,13 +11,15 @@ __NOTOC__
 == Configuration Options ==
 Pass these options to the CMake command line when first generating the project files.
 
-=== ChessPlusPlus ===
+=== ChessPlusPlus Configuration ===
 * <tt>-DCHESSPP_REDIRECT_OUTPUT=ON</tt> will force redirecting stdout and sterr to files, useful on Windows.
 ** <tt>-DCHESSPP_TRUNC_LOGS=ON</tt> will cause the aforementioned files to be cleared on each startup.
 
 === SFML Configuration ===
 * <tt>-DSFML_ROOT=path/to/sfml</tt> tells CMake where to find SFML if you don't have it installed to a normal location.
 * <tt>-DSFML_STATIC_LIBRARIES=ON</tt> tells CMake that you built SFML statically and thus need to link to it statically. The default is dynamic linking (DLLs on Windows).
+
+In the future we hope to have SFML be built automatically for you if you don't specify <tt>SFML_ROOT</tt>.
 
 === Boost Configuration ===
 * <tt>-DBOOST_ROOT=path/to/boost</tt> tells CMake where to find Boost if you don't have it installed to a normal location.
