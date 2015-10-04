@@ -1,3 +1,5 @@
+**This tutorial is outdated (for now) - good luck.**
+
 **This tutorial is for Windows users.**
 
 This tutorial teaches you how to:
