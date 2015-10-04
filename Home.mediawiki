@@ -1,11 +1,9 @@
-Welcome to the ChessPlusPlus wiki! This is a [http://www.cplusplus.com/ cplusplus.com] community project to show the power and elegance of C++11, SFML, and boost. It was [[History|started in mid-February]] of 2013.
+Welcome to the ChessPlusPlus wiki! This is a [http://www.cplusplus.com/ cplusplus.com] community project to show the power and elegance of C++14, SFML, and Boost. It was [[History|started in mid-February]] of 2013.
 
 Check out the information on [[Building]] and on the [[Design]] of the project, as well as [[Graphics and You]].
 
-Devolper IRC Channel:<br/>
-irc.freenode.net #ChessPlusPlus
-<br/>(You can join via [http://webchat.freenode.net/ webchat] if you don't have a client)
+Development discussion happens on Gitter: [![Join the chat at https://gitter.im/cpluspluscom/ChessPlusPlus](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cpluspluscom/ChessPlusPlus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 There is also the [http://cpluspluscom.GitHub.IO/ChessPlusPlus/ website] hosted by GitHub Pages, which is focused on maintaining game content. This wiki is focused on maintaining information on coding for the project.
 
-If you want to know what the latest developments are, check the [https://github.com/cpluspluscom/ChessPlusPlus/issues issues], the [https://github.com/cpluspluscom/ChessPlusPlus/network network graph], or whatever [https://github.com/LB--/ChessPlusPlus/compare/cpluspluscom:master...lb-refactor#files_bucket LB] and [https://github.com/Thumperrr/ChessPlusPlus/compare/cpluspluscom:master...master#files_bucket Thumper] are doing.
+If you want to know what the latest developments are, check the [https://github.com/cpluspluscom/ChessPlusPlus/issues issues], the [https://github.com/cpluspluscom/ChessPlusPlus/network network graph], or whatever other devs are doing in their own forks.
